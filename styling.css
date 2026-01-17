@@ -1,0 +1,164 @@
+ *{
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+     font-family: 'Poppins', sans-serif; 
+}
+body{
+      overflow-x: hidden;
+      padding: 0%;
+      margin: 0%;
+}
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    padding: 10px 90px;
+    box-sizing: border-box;
+    background: rgba(0,0,0,0.6);
+    border-bottom: 1px solid #fff;
+    z-index: 1000;
+}
+nav .logo{
+    padding: 22px 20px;
+    height: 80px;
+    float: left;
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: white;
+}
+nav ul{
+    list-style: none;
+    float: right;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+nav ul li a{
+    line-height: 80px;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+nav ul li a:hover{
+    background: rgba(255,255,255,0.2);
+    border-radius: 6px;
+}
+.main-width{
+      width: 1400px;
+      max-width: 95%;
+      margin: 0 auto;
+}
+.hero{
+       height: 100%;
+       width: 100%;
+      min-height: 100vh;
+      background: radial-gradient(#f9d349,20%, #d57e12);
+      position: relative;
+}
+.hero header .logo h2 a{
+	display: block;
+	font-size: 32px;
+	font-weight: 600;
+	text-decoration: none;
+	color: medium-purple;
+	text-align:center;
+}
+.hero header{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 40px 0 30px;
+}
+#btn{
+	height:39px;
+	width:100px;
+	border: 1px solid #f5dca8;
+	background:skyblue;
+	
+	
+}
+#btn:hover{
+	height:35px;
+	width:98px;
+	transform: scale(1.2);
+	border: 1px solid #f5dca8;
+	background: green;
+	color: black;
+	transition: .2s;
+
+	
+}
+
+
+
+.content{
+	padding-top: 140px;
+}
+.content .main-text{
+	position: relative;
+	z-index:2;
+	margin-bottom: 50px;
+}
+.content .main-text h6{
+	font-size: 14px;
+	font-weight: 400;
+	color: white;
+	margin-bottom: 40px;
+	
+}
+.content .main-text h1{
+	font-size: 100px;
+	line-height: 1;
+	color: orange;
+	margin: 0px 0px 45px;
+	font-family: 'permanent marker', cursive;
+}
+.content .main-text h3{
+	font-size: 18px;
+	font-width: 600;
+	color: white;
+}
+.content .main-text p{
+	max-width=100%;
+	width: 480px;
+	color: white;
+	line-height: 1.8;
+	font-size: 15px;
+	margin-bottom: 50px;
+}
+.content .main-text a{
+	display: inline-block;
+	text-decoration: none;
+	color: black;
+	background: orange;
+	border: 1px solid white;
+	padding: 9px 25px;
+	line-height: 1.4;
+	border-radius: 30px;
+	font-size: 14px;
+	font-weight: 500;
+	
+}
+.content .main-text a:hover{
+	transform: scale(1.2);
+	border: 1px solid #f5dca8;
+	background: transparent;
+	color: white;
+	transition: .2s;
+}
+.image{
+	position: absolute;
+	width: 100%;
+	height:57%;
+	bottom: 35%;
+	right: 0;
+	text-align: right;
+	
+}
